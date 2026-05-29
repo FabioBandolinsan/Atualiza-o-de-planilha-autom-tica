@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "robobioextratus",
+  "private_key_id": "abf91d3652fdfc96dcdc00a0715321999e7b277f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQChk1yippznkFl7\nY2NHRRdBqxEVhThKOoIVMvzY0mURqh5azR5wcMOSkvzqSRoowXLGuPYRRLpjUcB3\nIKvM6qjcj2NpmsQzhC25DvHSOpGftxUzM5bhJkeNbFYJvkZ3G8Ylzh4cF/POg+Fk\n+QHB9i5pG8dYmAtfdhZ68S4eOC7XIVfgyIHwEKCFthyV/rwDVd/zrhoXUiyIGEVw\n5B6U21IQ/7Gv/fCH0widVBED2Ehb5yLa27oB9rB2DyXLlrtj+BOc7qUJpXAwlxU0\nTq8TlSR44JopiGr8DWcnFy4PUPkd3RUV64rE6EZGevEaLcBX+8XCuCH2P4KmLysV\n5Ma9HN/dAgMBAAECggEAC4oTNRiSHyWbhmjoN7hS+2EkxLUxeneoP6xXC4MnLbZJ\nGbIJiP08snSl9HOJFz0Nneyqwjv21c4KYVenfWiK68mfz3R6q7U2cL+E/L8rFE2G\niZQXI/hQZuTEVkjNDoegxKVuWBJL2sVnbQctnXUgBmix+X1OXqB35YrhAM6BZeLC\nKRPG+yQsJhA0ArsHf8N2rK/C3GM4dWgd/94IoXQsMr78ZZpvcrDTkPx7xsjKCmdU\nSQi3IpLm6Eq6pyDansn9WoWQ/x0N3qCKTJsPWev2sXDnXmEqKr975lsgcnGdn35C\nMgMWfCysEWQ0dkA5y8JNTP7FtZAoKd8tqllLYIe0zwKBgQDUDbfsnzeOxmnE0YN9\nTfqunaVgX9fz57vtR3q5sS/ka9zuZVTzAQ9Cc8KV0l/Jo8VNI+VwMYD2auQZNqPd\nZImvZXsHs8/9b0NXWlcmDXNnKrjP/0DgxuJdCmpUwW/bGioOK2uD9i+x/NvKaF5d\nYRRd1P+nVVmnxPDKrj3TDm6ahwKBgQDDD5aVNfv56ijsfKMo5X1oZ95AjyKps431\nOCZykFNAaq8hOba+SsbSq6FbEpd9QmGETwOf6nAfHAG65xKooo2WUQ2ifn8q9UPU\nUrbAWVVBgiNCq4yd/BXrTNUresfRMHlCPswGhQnJv5x6p2FkcStVeulrfKt0pz+M\n7NYyLlWXewKBgBVkCOCqsv0JENRU2jHCsv34Ux1krbEh+DgYVM30jMM7Cj9WI3qb\n6cEnUkKwxQ7fIWEFtPhbVgoFgFr2wxLrOGRkFUQSpHGJTr66Ez54buLCUYBR3GaQ\nSXdfPJiuJq1wdzuUr7TRGcCXpEhHvPUofNh2Sw/DMVcWK8AWUZA/zXJzAoGAXALE\nY0n9vBtqhnMce7QU/eTQ/98E2Mvr0JpV+IB/5MjuJ1wUCZs4QjPXfyA7+UgQu9qR\nuSNbFDGf10wcjxNuelNtfRLyZY8gGc2SixUYlDgQ7egCApvgswehHktiahjVehwp\nHYIv5czOwUSnOjvv1viNlrhOIE6sOYuWVkFo+nUCgYB7x+qGMxipqOI5InItvdTz\nJ9FLouNijNC39nWqZA2j96d097JOSPJs5FMxsEGLEaptlXEJ3VZC3SHVNIj2fXSJ\nxS7TQ+YHH0uR1CVCjPmPo4lQ06jbKz8ZycdGmHdbLhLsHmNOMJJnIgk7Lq5NUBPl\n/2jacszchrfVdcfXA52kpA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "robo-bioextratus@robobioextratus.iam.gserviceaccount.com",
+  "client_id": "101711813326345726480",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/robo-bioextratus%40robobioextratus.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

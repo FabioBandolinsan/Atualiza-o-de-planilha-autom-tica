@@ -1,0 +1,62 @@
+{
+  "samples": [
+    {
+      "id_pedido": 24967213967,
+      "cidade_encontrada": "NAO INFORMADO",
+      "estrutura_contato": {
+        "id": 16927388433,
+        "nome": "SUPERMERCADO BOMBOM LTDA",
+        "tipoPessoa": "J",
+        "numeroDocumento": "04.136.442/0001-10"
+      }
+    },
+    {
+      "id_pedido": 24967201598,
+      "cidade_encontrada": "NAO INFORMADO",
+      "estrutura_contato": {
+        "id": 16927384479,
+        "nome": "SUPERMERCADO BOMBOM LTDA",
+        "tipoPessoa": "J",
+        "numeroDocumento": "04.136.442/0002-00"
+      }
+    },
+    {
+      "id_pedido": 24965844132,
+      "cidade_encontrada": "NAO INFORMADO",
+      "estrutura_contato": {
+        "id": 17925517117,
+        "nome": "OLIVEIRA E SANTOS COMERCIAL LTDA - MC",
+        "tipoPessoa": "J",
+        "numeroDocumento": "32.870.347/0002-62"
+      }
+    },
+    {
+      "id_pedido": 24964888522,
+      "cidade_encontrada": "NAO INFORMADO",
+      "estrutura_contato": {
+        "id": 17929281540,
+        "nome": "PMIX LTDA",
+        "tipoPessoa": "J",
+        "numeroDocumento": "36.881.201/0001-92"
+      }
+    },
+    {
+      "id_pedido": 24964861166,
+      "cidade_encontrada": "NAO INFORMADO",
+      "estrutura_contato": {
+        "id": 17929281540,
+        "nome": "PMIX LTDA",
+        "tipoPessoa": "J",
+        "numeroDocumento": "36.881.201/0001-92"
+      }
+    }
+  ],
+  "resumo": {
+    "total_pedidos": 69363,
+    "processados": 836,
+    "cidades": 1,
+    "dados": {
+      "NAO INFORMADO": 19120.0
+    }
+  }
+}
